@@ -20,6 +20,8 @@ Install scons and the gcc/g++ toolchain using your distribution's package manage
 
 The Serial Mux distribution comes with the required Boost libraries compiled for i686. If you want to compile a different variant, follow the instructions below. 
 
+Note: Versions of Boost prior to 1.49 do not work with GCC 4.7 or later, see [Boost Ticket #6165](https://svn.boost.org/trac/boost/ticket/6165). If you have a recent GCC, you will need to use an updated version of the Boost libraries. 
+
 1. Unpack the Boost libraries.
 
         $ tar xzf serial-mux_boost_1_46_1.tar.gz
@@ -37,7 +39,7 @@ The distribution you receive may have different version numbers than the example
 
         $ tar xzf serial-mux.tar.gz
 
-2. Build the Serial Mux with scons, the boost_base variable should be the path to the root of the Boost distribution. 
+2. Build the Serial Mux with scons, the `boost_base` variable should be the path to the root of the Boost distribution. 
 
         $ scons mux boost_base=../boost_1_46_1
 
