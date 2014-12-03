@@ -5,8 +5,8 @@ This document describes the steps to build the Serial Mux on a Linux platform.
 The Serial Mux requires: 
 
 * The GCC C++ toolchain (g++). The Serial Mux was built with g++ 4.1 and 4.4.7, later versions should work, though they may require tweaks to conform to later standards. 
-* The SCons tool is used as the Serial Mux build system. The Serial Mux was built with scons 1.3.1, later versions should work, but may produce warning messages. 
-* Boost C++ libraries. The Serial Mux was built using Boost library version 1.46.1. The Boost libraries used by the Serial Mux are available in serial-mux_boost_1_46_1.tar.gz. 
+* The [SCons tool](http://www.scons.org/) is used as the Serial Mux build system. The Serial Mux was built with scons 1.3.1, later versions should work, but may produce warning messages. 
+* [Boost C++ libraries](http://www.boost.org/). The Serial Mux was built using [Boost library version 1.46.1](http://www.boost.org/users/history/version_1_46_1.html). The Boost libraries used by the Serial Mux are available in serial-mux_boost_1_46_1.tar.gz. 
 
 The Serial Mux source code is available in serial-mux_1.1.2.15_linux.tar.gz.
 
