@@ -31,6 +31,12 @@ Note: Versions of Boost prior to 1.49 do not work with GCC 4.7 or later, see [Bo
         $ cd boost_1_46_1
         $ ./bjam threading=multi --with-date_time --with-program_options --with-filesystem --with-system --with-thread stage
 
+Note: More recent versions of boost use a bootstrap script to generate the build file. The following works with boost_1_61_0:
+
+        $ cd boost_1_61_0
+        $ ./bootstrap.sh --with-libraries=date_time,program_options,filesystem,system,thread
+        $ ./b2 threading=multi
+
 ### Build Serial Mux
 
 The distribution you receive may have different version numbers than the example file and directory names shown in the directions below.
